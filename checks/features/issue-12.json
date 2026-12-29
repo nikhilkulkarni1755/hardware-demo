@@ -1,0 +1,42 @@
+[
+  {
+    "name": "fertilizer-product",
+    "page": "products.html",
+    "steps": [
+      {
+        "action": "select",
+        "selector": "#category",
+        "value": "Garden"
+      },
+      {
+        "action": "expect_count",
+        "selector": "#product-list .product",
+        "value": "1"
+      },
+      {
+        "action": "expect_text",
+        "selector": "[data-id='fertilizer'] h3",
+        "value": "Fertilizer"
+      },
+      {
+        "action": "expect_text",
+        "selector": "[data-id='fertilizer'] .category",
+        "value": "Garden"
+      },
+      {
+        "action": "expect_text",
+        "selector": "[data-id='fertilizer'] .price",
+        "value": "$7.98"
+      },
+      {
+        "action": "click",
+        "selector": "[data-id='fertilizer'] button"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-count",
+        "value": "1"
+      }
+    ]
+  }
+]

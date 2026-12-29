@@ -10,6 +10,7 @@ const PRODUCTS = [
   { id: "wall-anchors", name: "Wall anchors, 50 pack", category: "Fasteners", price: 749 },
   { id: "interior-paint", name: "Interior paint, 1 gal", category: "Paint", price: 3499 },
   { id: "brush-set", name: "Paint brush set, 5 piece", category: "Paint", price: 1499 },
+  { id: "fertilizer", name: "Fertilizer", category: "Garden", price: 798 },
 ];
 
 function formatPrice(cents) {
