@@ -1,0 +1,85 @@
+[
+  {
+    "name": "address-brentwood-only",
+    "page": "store.html",
+    "steps": [
+      {
+        "action": "expect_text",
+        "selector": "#address",
+        "value": "Brentwood, CA"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Example Street"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Sampletown"
+      },
+      {
+        "action": "expect_text",
+        "selector": ".site-footer",
+        "value": "Ridgeline Hardware, Brentwood, CA"
+      },
+      {
+        "action": "goto",
+        "value": "index.html"
+      },
+      {
+        "action": "expect_text",
+        "selector": ".site-footer",
+        "value": "Ridgeline Hardware, Brentwood, CA"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Example Street"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Sampletown"
+      },
+      {
+        "action": "goto",
+        "value": "products.html"
+      },
+      {
+        "action": "expect_text",
+        "selector": ".site-footer",
+        "value": "Ridgeline Hardware, Brentwood, CA"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Example Street"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Sampletown"
+      },
+      {
+        "action": "goto",
+        "value": "cart.html"
+      },
+      {
+        "action": "expect_text",
+        "selector": ".site-footer",
+        "value": "Ridgeline Hardware, Brentwood, CA"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Example Street"
+      },
+      {
+        "action": "expect_no_text",
+        "selector": "body",
+        "value": "Sampletown"
+      }
+    ]
+  }
+]
