@@ -1,0 +1,64 @@
+[
+  {
+    "name": "add to cart animation on products and home",
+    "page": "products.html",
+    "steps": [
+      {
+        "action": "expect_count",
+        "selector": ".added",
+        "value": "0"
+      },
+      {
+        "action": "click",
+        "selector": "#product-list .product:first-child button"
+      },
+      {
+        "action": "expect_visible",
+        "selector": "#product-list .product:first-child button.added"
+      },
+      {
+        "action": "expect_css",
+        "selector": "#product-list .product:first-child button",
+        "value": "animation-name: added-press"
+      },
+      {
+        "action": "expect_css",
+        "selector": "#cart-count",
+        "value": "animation-name: added-bump"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-count",
+        "value": "1"
+      },
+      {
+        "action": "goto",
+        "value": "index.html"
+      },
+      {
+        "action": "expect_count",
+        "selector": ".added",
+        "value": "0"
+      },
+      {
+        "action": "click",
+        "selector": "#featured .product:first-child button"
+      },
+      {
+        "action": "expect_css",
+        "selector": "#featured .product:first-child button",
+        "value": "animation-name: added-press"
+      },
+      {
+        "action": "expect_css",
+        "selector": "#cart-count",
+        "value": "animation-name: added-bump"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-count",
+        "value": "2"
+      }
+    ]
+  }
+]
