@@ -1,0 +1,18 @@
+[
+  {"name": "Home shows featured products", "page": "index.html", "steps": [
+    {"action": "expect_count", "selector": "#featured .product", "value": "3"}]},
+  {"name": "Products can be filtered by category", "page": "products.html", "steps": [
+    {"action": "expect_count", "selector": "#product-list .product", "value": "10"},
+    {"action": "select", "selector": "#category", "value": "Paint"},
+    {"action": "expect_count", "selector": "#product-list .product", "value": "2"}]},
+  {"name": "Cart adds and removes an item", "page": "products.html", "steps": [
+    {"action": "click", "selector": "[data-id='claw-hammer'] button"},
+    {"action": "click", "selector": "[data-id='claw-hammer'] button"},
+    {"action": "expect_text", "selector": "#cart-count", "value": "2"},
+    {"action": "goto", "value": "cart.html"},
+    {"action": "expect_text", "selector": "#cart-subtotal", "value": "$37.98"},
+    {"action": "click", "selector": "[data-id='claw-hammer'] .remove"},
+    {"action": "expect_visible", "selector": "#cart-empty"}]},
+  {"name": "Store page lists hours", "page": "store.html", "steps": [
+    {"action": "expect_text", "selector": "#hours", "value": "Saturday"}]}
+]

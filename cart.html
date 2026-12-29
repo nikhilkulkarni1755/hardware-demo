@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | Ridgeline Hardware</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ridgeline Hardware</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="store.html">Our store</a>
+        <a href="cart.html" aria-current="page">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Your cart</h1>
+    <p id="cart-empty">Your cart is empty. <a href="products.html">Browse products</a></p>
+    <div id="cart-contents" hidden>
+      <table>
+        <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th></th></tr></thead>
+        <tbody id="cart-rows"></tbody>
+      </table>
+      <p class="total">Subtotal: <strong id="cart-subtotal"></strong></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Ridgeline Hardware, 100 Example Street, Sampletown</div>
+  </footer>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/cart-page.js"></script>
+</body>
+</html>
