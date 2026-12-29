@@ -8,7 +8,10 @@ function productCard(product) {
     <p class="category">${product.category}</p>
     <p class="price">${formatPrice(product.price)}</p>
     <button class="button" type="button">Add to cart</button>`;
-  card.querySelector("button").addEventListener("click", () => addToCart(product.id));
+  card.querySelector("button").addEventListener("click", (event) => {
+      addToCart(product.id);
+      showAdded(event.currentTarget);
+    });
   return card;
 }
 

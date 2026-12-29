@@ -25,6 +25,19 @@ nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .product h3 { margin: 0; font-size: 17px; }
 .product .category { color: var(--muted); font-size: 14px; margin: 2px 0 12px; }
 .product .price { font-size: 20px; font-weight: 700; margin: auto 0 12px; }
+.product .button { position: relative; }
+.product .button.added { animation: added-press 0.3s ease-out; }
+.product .button.added::after { content: "+1"; position: absolute; right: 12px; bottom: 100%; color: var(--accent); font-size: 20px; font-weight: 700; opacity: 0; pointer-events: none; animation: added-float 0.9s ease-out; }
+#cart-count { display: inline-block; }
+#cart-count.added { animation: added-bump 0.5s ease-out; }
+@keyframes added-press { 40% { transform: scale(0.95); } }
+@keyframes added-float { 0% { opacity: 0; transform: translateY(12px); } 25%, 60% { opacity: 1; } 100% { opacity: 0; transform: translateY(-20px); } }
+@keyframes added-bump { 40% { transform: scale(1.6); } }
+@keyframes added-fade { 25%, 60% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .product .button.added, #cart-count.added { animation: none; }
+  .product .button.added::after { animation: added-fade 0.9s ease-out; }
+}
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
 input, select, textarea { font: inherit; padding: 8px 10px; border: 1px solid #929ca3; border-radius: 4px; background: #fff; color: inherit; }
