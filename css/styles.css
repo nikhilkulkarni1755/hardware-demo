@@ -1,4 +1,4 @@
-:root { --ink: #22272b; --muted: #59636b; --line: #d5dadd; --bg: #f5f6f6; --accent: #1f5b4a; }
+:root { --ink: #22272b; --muted: #59636b; --line: #d5dadd; --bg: orange; --accent: #1f5b4a; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--bg); }

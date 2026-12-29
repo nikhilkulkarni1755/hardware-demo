@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Background color is orange",
+    "page": "index.html",
+    "steps": [
+      {
+        "action": "expect_css",
+        "selector": "body",
+        "value": "background-color: orange"
+      }
+    ]
+  }
+]
