@@ -1,0 +1,72 @@
+[
+  {
+    "name": "cart-sales-tax",
+    "page": "products.html",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-id='claw-hammer'] button"
+      },
+      {
+        "action": "goto",
+        "value": "cart.html"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-subtotal",
+        "value": "$18.99"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-tax",
+        "value": "$1.52"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-total",
+        "value": "$20.51"
+      },
+      {
+        "action": "goto",
+        "value": "products.html"
+      },
+      {
+        "action": "click",
+        "selector": "[data-id='cordless-drill'] button"
+      },
+      {
+        "action": "goto",
+        "value": "cart.html"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-subtotal",
+        "value": "$117.99"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-tax",
+        "value": "$9.44"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-total",
+        "value": "$127.43"
+      },
+      {
+        "action": "click",
+        "selector": "tr[data-id='claw-hammer'] .remove"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-tax",
+        "value": "$7.92"
+      },
+      {
+        "action": "expect_text",
+        "selector": "#cart-total",
+        "value": "$106.92"
+      }
+    ]
+  }
+]
