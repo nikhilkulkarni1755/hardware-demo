@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Home page button text change",
+    "page": "index.html",
+    "steps": [
+      {
+        "action": "expect_text",
+        "selector": ".button",
+        "value": "Shop now"
+      }
+    ]
+  }
+]
